@@ -2,12 +2,13 @@
 Harjoitustyönä on tarkoitus tehdä pörssiosakkeiden seuranta sivusto. Sivustto rakentuu Asp.net frameworkkin ympärille ja pörssiosakekurssit haetaan Yahoon finance REST API:a hyödyntäen. Muitakin mahdollisia REST API:a voidaan käyttää mikäli ne koetaan hyödyllisiksi. Harjoitukseen lisätään oma tietokanta joka sisältää pörsissä olevat yritykset ja näiden lyhenne symboolit. Api:sta saatu data lopussa analysoidaan ja näytetään dashboard tapaisella sivulla.
 
 ## Tärkeimmät toiminnallisuudet & Ohjelmistoarkkitehtuuri kaavio
-Ohjelmiston tärkeimpiä ominaisuuksia on saada tietoa halutun yrityksen tämänhetkisen osakekurssista, päivän heilahtelu eli siis päivän ylin ja alin osakekurssi sekä kuukausi katsaus kuluneesta kuukaudesta joka esitettään graafisesti dasboardi:ssa.
+Ohjelmiston tärkeimpiä ominaisuuksia on saada tietoa halutun yrityksen tämänhetkisen osakekurssista, päivän heilahtelu eli siis päivän ylin ja alin osakekurssi sekä kuukausi katsaus kuluneesta kuukaudesta joka esitettään graafisesti dasboardi:ssa. Saadun datan analysointi ja vertailu vanhempaan.
 
 ### Tietokanta
 
+
 ### Mockup
 
-### Lisä ominaisuudet
+#### Lisä ominaisuudet
 Lisä ominaisuuksina mikäli kerkiää niin uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia.
 
