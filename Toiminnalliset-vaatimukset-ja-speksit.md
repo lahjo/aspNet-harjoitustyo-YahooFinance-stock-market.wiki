@@ -17,7 +17,9 @@ Alla olevassa arkkitehtuuri kaaviossa on kuvastettu ohjelmassa käytettäviä so
 
 
 ### Tietokanta
+Ohjelman oma tietokantaa tarvitaan yritysten nimien ja pörssi symbolien tallentamiseen. Tietokanta on MySQL pohjainen ja sisältää yhden taulun  johon tarvittava tieto saadaan tallennettua
 
+![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/database.png)
 
 ### Mockup
 
