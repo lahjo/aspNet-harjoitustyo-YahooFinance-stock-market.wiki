@@ -26,7 +26,7 @@ Ohjelman oma tietokantaa tarvitaan yritysten nimien ja pörssi symbolien tallent
 
 ### Aikataulutus
 Ohjelmaan pyritään käyttämään kurssin loppuaika ja lisätään ominaisuuksia aikarajan puitteissa.
-Harjotustyöhön käytettävä aika arviolta noin 90 tuntia.
+Kyseisen harjotustyöhön vaativa aika on arviolta noin 90 tuntia.
 
 #### Lisäominaisuudet
 Lisäominaisuuksina mikäli on aikaa sovellukseen lisätään uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia olemassa olevan datan perusteella.
