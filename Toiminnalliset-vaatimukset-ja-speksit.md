@@ -4,6 +4,7 @@ Harjoitustyönä on tarkoitus tehdä pörssiosakkeiden seuranta sivusto. Sivustt
 ## Tärkeimmät toiminnallisuudet & Ohjelmistoarkkitehtuuri kaavio
 Ohjelmiston tärkeimpiä ominaisuuksia on saada tietoa halutun yrityksen tämänhetkisen osakekurssista, päivän heilahtelu eli siis päivän ylin ja alin osakekurssi sekä kuukausi katsaus kuluneesta kuukaudesta joka esitettään graafisesti dasboardi:ssa. Saadun datan analysointi ja sen vertailu vanhempaan tietoon.
 
+Alla olevassa kuvassa on kuvastettu yksinkertaistettu versio ohjelman toiminnallisuudesta
 ![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/toiminta.png)
 
 ### Tietokanta
