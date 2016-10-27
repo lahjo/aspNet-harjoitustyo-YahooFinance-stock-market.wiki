@@ -22,6 +22,7 @@ Ohjelman oma tietokantaa tarvitaan yritysten nimien ja pörssi symbolien tallent
 ![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/database.png)
 
 ### Mockup
+![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/mockup.png)
 
 #### Lisäominaisuudet
 Lisäominaisuuksina mikäli on aikaa sovellukseen lisätään uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia olemassa olevan datan perusteella.
