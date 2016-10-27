@@ -24,6 +24,10 @@ Ohjelman oma tietokantaa tarvitaan yritysten nimien ja pörssi symbolien tallent
 ### Mockup
 ![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/mockup.png)
 
+### Aikataulutus
+Ohjelmaan pyritään käyttämään kurssin loppuaika ja lisätään ominaisuuksia aikarajan puitteissa.
+Harjotustyöhön käytettävä aika arviolta noin 90 tuntia.
+
 #### Lisäominaisuudet
 Lisäominaisuuksina mikäli on aikaa sovellukseen lisätään uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia olemassa olevan datan perusteella.
 
