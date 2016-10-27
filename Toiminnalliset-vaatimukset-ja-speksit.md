@@ -11,6 +11,6 @@ Ohjelmiston tärkeimpiä ominaisuuksia on saada tietoa halutun yrityksen tämän
 
 ### Mockup
 
-#### Lisä ominaisuudet
+#### Lisäominaisuudet
 Lisä ominaisuuksina mikäli kerkiää niin uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia.
 
