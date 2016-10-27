@@ -9,7 +9,7 @@ Alla olevassa kuvassa on kuvastettu yksinkertaistettu versio ohjelman toiminnall
 ![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/toiminta.png)
 
 
-Alla olevassa arkkitehtuuri kaaviossa on kuvastettu ohjelmassa käytettäviä sovellusrajapintoja ja frameworkejä joita tullaan käyttämään
+Alla olevassa arkkitehtuuri kaaviossa on kuvastettu ohjelmassa käytettäviä sovellusrajapintoja ja frameworkejä
 ![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/arkkitehtuuri.png)
 
 
