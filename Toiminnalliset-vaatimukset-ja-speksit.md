@@ -19,5 +19,5 @@ Alla olevassa arkkitehtuuri kaaviossa on kuvastettu ohjelmassa käytettäviä so
 ### Mockup
 
 #### Lisäominaisuudet
-Lisäominaisuuksina mikäli kerkiää niin uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia.
+Lisäominaisuuksina mikäli on aikaa sovellukseen lisätään uutisten haku yrityksen perusteella jotka näytetään omassa sarakkeessaan pörssikurssin yhteydessä. Alkeellista kurssien ennakointia.
 
