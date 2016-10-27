@@ -5,7 +5,13 @@ Harjoitustyönä on tarkoitus tehdä pörssiosakkeiden seuranta sivusto. Sivustt
 Ohjelmiston tärkeimpiä ominaisuuksia on saada tietoa halutun yrityksen tämänhetkisen osakekurssista, päivän heilahtelu eli siis päivän ylin ja alin osakekurssi sekä kuukausi katsaus kuluneesta kuukaudesta joka esitettään graafisesti dasboardi:ssa. Saatu datan analysoidaan ja sitä vertaillaan aiempiin pörssitietoihin.
 
 Alla olevassa kuvassa on kuvastettu yksinkertaistettu versio ohjelman toiminnallisuudesta
+
 ![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/toiminta.png)
+
+
+Alla olevassa arkkitehtuuri kaaviossa on kuvastettu ohjelmassa käytettäviä sovellusrajapintoja ja frameworkejä joita tullaan käyttämään
+![](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/arkkitehtuuri.png)
+
 
 ### Tietokanta
 
