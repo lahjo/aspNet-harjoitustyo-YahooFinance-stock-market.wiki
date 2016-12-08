@@ -3,7 +3,9 @@ Ohjelmalla on mahdollista hakea yrityksen finanssi tietoja viiden vuoden ajalta 
 
 Ohjelmassa on pyritty käyttämään mahdollisimman paljon julkisia ja avoimia Application programming interfaceja jotta käytännössä ohjelmasta on mahdollista ottaa haluttu luokka ja implementoida se toiseen ohjelmaan ilman että tarvitsee hankkia erillisiä Application programming interface avaimia.
 
+Ohjelma on deployjattu Microsoftin azure pilvipalveluun jossa se pyörii omana ohjelmanaan web application muodossa. Halutessaan ohjelmaa voi kokeilla seuraavasta linkistä:
 
+http://finance-asp.azurewebsites.net/
 
 --------------------------------------------------------------------------------------------------------------------
 ### Asennus & Järjestelmä vaatimukset
