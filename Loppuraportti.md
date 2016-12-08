@@ -46,8 +46,11 @@ Yrityksen tuotiedot haetaan Morningstar's rajapinnasta ja tiedot esitetään siv
 
 ![Tulot](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/incomeStatement.png)
 
-### Toteutettu käyttöliittymä
+Haku toiminto on toteutettu Markit On Demand Application programming interfacen avulla josta noudetaan tekstikenttään suotetyn tekstin mahdollisia yritys ehdottuksia.
 
+![Haku](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/search.png)
+
+Viimeinen Application programming interface jota on käytetty on DBpedian josta noudetaan yrityksen lyhyt kuvaus.
 --------------------------------------------------------------------------------------------------------------------
 ### Jatkokehitys
 Mahdollisina jatkokehityksinö voisi olla oman tietokannan pystytys johon tieto kerättäisiin data mining tyyppiseen data lake ajattelu mallin tapaan, näin myös Application programming interfacejen jatkuva kysely ja kuormitus vähenisi koska tieto saataisiin omasta tietokannasta ja vain uusi data louhittaisiin Application programming interfacejen avulla omaan tietokantaan.
