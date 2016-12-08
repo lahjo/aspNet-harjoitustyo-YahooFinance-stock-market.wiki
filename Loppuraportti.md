@@ -1,5 +1,5 @@
 ### Ohjelma lyhyesti
-Ohjelmalla on mahdollista hakea yrityksen finanssi tietoja viiden vuoden ajalta ja saada yrityksen osakemarkkina tietoja kuluneen vuoden ajalta. Ohjelma myös etsii samalla valittuun yritykseen koskevia uutisia ja analysoi uutisen mielipide sävyn (Sentiment analysis) ja samalla poimii tärkeimpiä avain sanoja ja analysoi niiden relevanssin uutiseen.
+Ohjelmalla on mahdollista hakea yrityksen finanssi tietoja viiden vuoden ajalta ja saada yrityksen osakemarkkina tietoja maksimissaan kuluneen vuoden ajalta. Ohjelma myös etsii samalla valittuun yritykseen koskevia uutisia ja analysoi uutisen mielipide sävyn (Sentiment analysis) ja samalla poimii tärkeimpiä avain sanoja ja analysoi niiden relevanssin uutiseen.
 
 Ohjelmassa on pyritty käyttämään mahdollisimman paljon julkisia ja avoimia Application programming interfaceja jotta käytännössä ohjelmasta on mahdollista ottaa haluttu luokka ja implementoida se toiseen ohjelmaan ilman että tarvitsee hankkia erillisiä Application programming interface avaimia.
 
