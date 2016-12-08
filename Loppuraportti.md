@@ -50,7 +50,7 @@ Haku toiminto on toteutettu Markit On Demand Application programming interfacen 
 
 ![Haku](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/search.png)
 
-Viimeinen Application programming interface jota on käytetty on DBpedian josta noudetaan yrityksen lyhyt kuvaus.
+Viimeinen Application programming interface jota on käytetty on DBpedian josta noudetaan yrityksen lyhyt kuvaus
 --------------------------------------------------------------------------------------------------------------------
 ### Jatkokehitys
 Mahdollisina jatkokehityksinö voisi olla oman tietokannan pystytys johon tieto kerättäisiin data mining tyyppiseen data lake ajattelu mallin tapaan, näin myös Application programming interfacejen jatkuva kysely ja kuormitus vähenisi koska tieto saataisiin omasta tietokannasta ja vain uusi data louhittaisiin Application programming interfacejen avulla omaan tietokantaan.
