@@ -26,7 +26,9 @@ Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaa
 
 --------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto
+Ohjelma ja luokat on pyritty rakentamaan palapemiäisiksi osiksi, jotta ylläpitäminen ja mahdollinen ohjelman osan poistaminen tai päivittäminen olisi helpompaa.
 
+![code map](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/codeMap.png)
 
 ### Toteutettu käyttöliittymä
 
