@@ -19,6 +19,11 @@ Asetuksissa annetaan azuren web aplication ftp osoite, käyttäjä nimi, salasan
 
 ![ftp asetukset](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/pub01.png)
 
+
+Mikäli azuressa ei vielä ole nostettu web applicationia pystyyn voi sen myös tehdä visual studion kautta ja samalla pushata projektin azureen.
+
+Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaattisesti uuden koodin joka voidaan testata ja lopuksi buildata pilveen.
+
 ### Ohjelmisto
 Ohjelmaan ei saatu toteutettua kaikkea mitä alkusuunitelmaan oli listattu. Ohjelman alkuperäisestä suunitelmasta saatiin toteutettua tiedon haku kannasta sekä datan käsittely työpöytäpuolella.
 
