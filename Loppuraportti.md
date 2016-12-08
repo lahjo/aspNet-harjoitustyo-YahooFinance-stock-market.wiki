@@ -22,7 +22,7 @@ Asetuksissa annetaan azuren web aplication ftp osoite, käyttäjä nimi, salasan
 
 Mikäli azuressa ei vielä ole nostettu web applicationia pystyyn voi sen myös tehdä visual studion kautta ja samalla pushata projektin azureen.
 
-Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaattisesti uuden koodin joka voidaan testata ja lopuksi buildata pilveen.
+Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaattisesti uuden koodin joka voidaan haluttujen testienläpi ja lopuksi buildata pilveen.
 
 ### Ohjelmisto
 
