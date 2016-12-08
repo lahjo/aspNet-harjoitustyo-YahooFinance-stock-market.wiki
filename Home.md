@@ -2,4 +2,4 @@
 
 ------------------------------------------------------------------------------------------------------------------
 
-[Loppuraportti](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/wiki/Toiminnalliset-vaatimukset-ja-speksit)
+[Loppuraportti](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/wiki/Loppuraportti)
