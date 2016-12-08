@@ -9,7 +9,11 @@ http://finance-asp.azurewebsites.net/
 
 --------------------------------------------------------------------------------------------------------------------
 ### Asennus & Järjestelmä vaatimukset
-Koneen järjestelmävaatimuksena ohjelmanpyörittämiseen on windows pohjainen järjestelmä johon on asennettu Net Framework 4.5. 
+Mikäli ohjelmaa ajetaan localisti visual studion kautta riittää pelkkä repositorin cloonaaminen ja avata projekti tiedosto. Repositorissa tulee mukana kaikki vaaditut kirjastot ja tiedostot ohjelman täysimittaisen ajaamiseen.
+
+Mikäli ohjelman haluaa deployjata Microsoftin azureen pitää index.aspx tiedoston nimi vaihtaa Default.aspx:si koska asp.net:ssä aloitus sivu Default nimellä index nimen sijaan. Deployjaaminen azureen onnistuu esim visual studion avulla jossa projektin kohdalla vlitan publish jonka jälkeen valitaan haluttu pushaus tapa kuten esim ftp tiedoston siirto tapa.
+
+
 
 ### Ohjelmisto
 Ohjelmaan ei saatu toteutettua kaikkea mitä alkusuunitelmaan oli listattu. Ohjelman alkuperäisestä suunitelmasta saatiin toteutettua tiedon haku kannasta sekä datan käsittely työpöytäpuolella.
