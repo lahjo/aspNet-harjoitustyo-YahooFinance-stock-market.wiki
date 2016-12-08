@@ -60,5 +60,7 @@ Myös ohjelmaan voisi lisätä osake hakua rajapinnan laajutta, tällä hetkell�
 
 --------------------------------------------------------------------------------------------------------------------
 ### Loppuajatukset
+Itse olen tyytyväinen lopputulokseen ja harjoitus oli sopivan haastava eri Apien hallinnan kannalta ja datan esittämisestä Single page tyyppiselle ohjelmalle.
 
+Tunteja tyhön käytetty keskimäärin noin 40h.
 
