@@ -3,3 +3,7 @@
 ------------------------------------------------------------------------------------------------------------------
 
 [Loppuraportti](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/wiki/Loppuraportti)
+
+------------------------------------------------------------------------------------------------------------------
+
+[Esityksen power point](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/asp-net2.pptx)
