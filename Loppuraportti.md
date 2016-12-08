@@ -11,9 +11,13 @@ http://finance-asp.azurewebsites.net/
 ### Asennus & Järjestelmä vaatimukset
 Mikäli ohjelmaa ajetaan localisti visual studion kautta riittää pelkkä repositorin cloonaaminen ja avata projekti tiedosto. Repositorissa tulee mukana kaikki vaaditut kirjastot ja tiedostot ohjelman täysimittaisen ajaamiseen.
 
-Mikäli ohjelman haluaa deployjata Microsoftin azureen pitää index.aspx tiedoston nimi vaihtaa Default.aspx:si koska asp.net:ssä aloitus sivu Default nimellä index nimen sijaan. Deployjaaminen azureen onnistuu esim visual studion avulla jossa projektin kohdalla vlitan publish jonka jälkeen valitaan haluttu pushaus tapa kuten esim ftp tiedoston siirto tapa.
+Mikäli ohjelman haluaa deployjata Microsoftin azureen pitää index.aspx tiedoston nimi vaihtaa Default.aspx:si koska asp.net:ssä aloitus sivu Default nimellä index nimen sijaan. Deployjaaminen azureen onnistuu esim visual studion avulla jossa projektin kohdalla valitan publish jonka jälkeen valitaan haluttu pushaus tapa kuten esim ftp tiedoston siirto tapa.
 
+![visual studio publish ftp](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/pub.png)
 
+Asetuksissa annetaan azuren web aplication ftp osoite, käyttäjä nimi, salasana ja loppu urli. Visual studio push projektin azureen ja avaa lopuksi selaimen.
+
+![ftp asetukset](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/pub01.png)
 
 ### Ohjelmisto
 Ohjelmaan ei saatu toteutettua kaikkea mitä alkusuunitelmaan oli listattu. Ohjelman alkuperäisestä suunitelmasta saatiin toteutettua tiedon haku kannasta sekä datan käsittely työpöytäpuolella.
