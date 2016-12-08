@@ -15,7 +15,7 @@ Mikäli ohjelman haluaa deployjata Microsoftin azureen pitää index.aspx tiedos
 
 ![visual studio publish ftp](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/pub.png)
 
-Asetuksissa annetaan azuren web aplication ftp osoite, käyttäjä nimi, salasana ja loppu urli. Visual studio push projektin azureen ja avaa lopuksi selaimen.
+Asetuksissa annetaan azuren web aplication ftp osoite, käyttäjä nimi, salasana ja loppu urli. Visual studio pushaa projektin azureen ja avaa lopuksi selaimen.
 
 ![ftp asetukset](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/pub01.png)
 
@@ -31,8 +31,10 @@ Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaa
 ### Toteutettu käyttöliittymä
 
 
-### Bugit & Jatkokehitys
+### Jatkokehitys
+Mahdollisina jatkokehityksinö voisi olla oman tietokannan pystytys johon tieto kerättäisiin data mining tyyppiseen data lake ajattelu mallin tapaan, näin myös Application programming interfacejen jatkuva kysely ja kuormitus vähenisi koska tieto saataisiin omasta tietokannasta ja vain uusi data louhittaisiin Application programming interfacejen avulla omaan tietokantaan.
 
+Myös ohjelmaan voisi lisätä osake hakua rajapinnan laajutta, tällä hetkellä ei välttämättä esim Helsingin pörssiin kuuluvien yhtiöiden tietoja saada noudettua toivotulla tavalla koska käytetyt Application programming interfacet ovat suuntautuneita Amerikan pörssiosake kurssi seurantaan pääsääntöisesti.
 
 ### Loppuajatukset
 
