@@ -36,6 +36,12 @@ Yahoosta tai Googlesta haetaan osakeyhtiön osakekurssi, päivän ylin ja alin o
 ![Osake kurssi](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/quote.png)
 ![Mennyt osake kurssi](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/chartHistoricData.png)
 
+Ohjelmisto hakee uutiset Yahoon RRS feedistä jonka jälkeen feedi parsetaan ja listataan sivustolle. Uutiset heitetään IBM bluemixiin jossa niille tehdään Sentiment analyysi sekä etsitään tärkeimmät avainsanat jonka jölkeen saatu tulos liitetään kuhunkin uutiseen.
+
+![uutiset](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/news.png)
+
+![avainsanat](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/keywords.png)
+
 ### Toteutettu käyttöliittymä
 
 --------------------------------------------------------------------------------------------------------------------
