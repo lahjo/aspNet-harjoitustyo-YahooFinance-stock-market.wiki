@@ -25,22 +25,26 @@ Mikäli azuressa ei vielä ole nostettu web applicationia pystyyn voi sen myös 
 Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaattisesti uuden koodin joka voidaan haluttujen testienläpi ja lopuksi buildata pilveen.
 
 --------------------------------------------------------------------------------------------------------------------
-### Ohjelmisto
+### Ohjelmisto & Toiminta
 Ohjelma ja luokat on pyritty rakentamaan palapemiäisiksi osiksi, jotta ylläpitäminen ja mahdollinen ohjelman osan poistaminen tai päivittäminen olisi helpompaa.
 
 ![code map](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/codeMap.png)
 
-Ohjelmistossa pääasiallisena Application programming interfacena käytetännn Yahoon tarjoamaa YQL rajapintaa, mutta tueksi on laitettu Googlen finance rajapinta siltä varalta jos Yahoon rajapinta kaatuu tai antaa vajaavaista tietoa.
+Ohjelmassa pääasiallisena Application programming interfacena käytetännn Yahoon tarjoamaa YQL rajapintaa, mutta tueksi on laitettu Googlen finance rajapinta siltä varalta jos Yahoon rajapinta kaatuu tai antaa vajaavaista tietoa.
 Yahoosta tai Googlesta haetaan osakeyhtiön osakekurssi, päivän ylin ja alin osake heilahdus sekä haetaan yrityksen markkina-arvo. Samalla myös noudetaan yrityksen osake kurssi tiedot maksimissaan vuoden ajalta. Tämä siitä syystä koska Application programming interface on julkinen rajapinta jossa on rajoitettu kutsu määrä ja tätä kutsumäärää pyritään pitämään mahdollisimman alhaisen mutta silti saada tarvittava tieto.
 
 ![Osake kurssi](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/quote.png)
 ![Mennyt osake kurssi](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/chartHistoricData.png)
 
-Ohjelmisto hakee uutiset Yahoon RRS feedistä jonka jälkeen feedi parsetaan ja listataan sivustolle. Uutiset heitetään IBM bluemixiin jossa niille tehdään Sentiment analyysi sekä etsitään tärkeimmät avainsanat jonka jölkeen saatu tulos liitetään kuhunkin uutiseen.
+Ohjelma hakee uutiset Yahoon RRS feedistä jonka jälkeen feedi parsetaan ja listataan sivustolle. Uutiset heitetään IBM bluemixiin jossa niille tehdään Sentiment analyysi sekä etsitään tärkeimmät avainsanat jonka jölkeen saatu tulos liitetään kuhunkin uutiseen.
 
 ![uutiset](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/news.png)
 
 ![avainsanat](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/keywords.png)
+
+Yrityksen tuotiedot haetaan Morningstar's rajapinnasta ja tiedot esitetään sivustolla taulukko muodossa sekä kaaviona.
+
+![Tulot](https://github.com/lahjo/aspNet-harjoitustyo-YahooFinance-stock-market/blob/master/wiki-kuvat/incomeStatement.png)
 
 ### Toteutettu käyttöliittymä
 
