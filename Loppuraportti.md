@@ -24,6 +24,7 @@ Mikäli azuressa ei vielä ole nostettu web applicationia pystyyn voi sen myös 
 
 Azureen myös voi luoda CI ketjun jossa azure hakee github repositorista automaattisesti uuden koodin joka voidaan haluttujen testienläpi ja lopuksi buildata pilveen.
 
+--------------------------------------------------------------------------------------------------------------------
 ### Ohjelmisto
 
 
